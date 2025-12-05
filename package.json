@@ -1,5 +1,5 @@
 {
-  "name": "color-scheme-generator",
+  "name": "@iflow-mcp/color-scheme-generator",
   "version": "1.0.0",
   "description": "MCP server for generating harmonious color schemes using The Color API",
   "type": "module",
